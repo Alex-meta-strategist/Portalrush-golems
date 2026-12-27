@@ -1,0 +1,10 @@
+# Gravéternel, animation « cleave », pose 14
+scoreboard players set @s moteur.pose 15
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os0] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.0006f,-3.34895f,0.089f],left_rotation:[0f,-0.0094f,0f,1f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.05f,-1.08745f,1.2894f],left_rotation:[0.0686f,0.0376f,0.0086f,0.9969f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.0607f,-1.77295f,1.2285f],left_rotation:[0.1207f,0.038f,0.0066f,0.9919f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os16] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.0196f,-1.93095f,0.9118f],left_rotation:[0.1069f,0.0186f,0.0021f,0.9941f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os20] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.5004f,-4.21365f,0.0988f],left_rotation:[-0.0119f,0.0009f,-0.0002f,0.9999f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os21] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.4969f,-3.37045f,0.2692f],left_rotation:[-0.3421f,-0.0096f,-0.0019f,0.9396f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os22] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0.5163f,-3.89425f,0.5248f],left_rotation:[0.215f,0.0454f,-0.0238f,0.9753f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

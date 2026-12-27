@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Le prix"
+                },
+                "author": "Oriel",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Personne ne l'a vu venir. C'est normal, c'était justement ça, le problème.\n\nUne pierre qui reçoit un nom le garde. Celui qui le grave ne l'a plus."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ma mère a gravé le visage de mon père pour ne jamais le perdre.\n\nLe lendemain, elle m'a demandé qui était l'homme assis à table."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Il aurait fallu arrêter. Nous avons gravé plus vite, pour rattraper ce qui partait.\n\nLes Murmuroches, ce sont nos dernières phrases. Elles les répètent sans les comprendre."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Moi, j'écris à l'encre. L'encre pâlit, elle ne prend rien pour elle.\n\nC'est une mauvaise mémoire, et une bonne amie."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

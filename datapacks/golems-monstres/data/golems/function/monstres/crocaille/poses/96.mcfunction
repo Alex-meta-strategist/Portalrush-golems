@@ -1,0 +1,11 @@
+# Crocaille, animation « walk », pose 7
+scoreboard players set @s moteur.pose 97
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[-0.317f,-1.36822f,0.6037f],left_rotation:[-0.0312f,-0.0007f,-0.0019f,0.9995f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.2982f,-0.88422f,0.2488f],left_rotation:[0.5677f,-0.024f,0.039f,0.8219f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0.3145f,-1.11812f,0.126f],left_rotation:[-0.1361f,-0.0289f,-0.006f,0.9903f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0.3115f,-1.24672f,0.1701f],left_rotation:[0.2233f,0.0018f,-0.001f,0.9747f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os15] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[0.163f,-0.64282f,-1.2266f],left_rotation:[-0.1142f,-0.2275f,0.006f,0.967f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os16] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.3125f,-0.86642f,-0.388f],left_rotation:[-0.4572f,0.0057f,0.0093f,0.8893f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os18] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.3153f,-1.17432f,-0.4515f],left_rotation:[-0.3544f,0.0024f,0.0007f,0.9351f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os19] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.3149f,-1.25472f,-0.3714f],left_rotation:[-0.0509f,0.0025f,0f,0.9987f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

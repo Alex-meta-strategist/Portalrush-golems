@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Lire la Porte"
+                },
+                "author": "Oriel",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Tu veux lire nos pierres ? Commence par la Porte, près de la Grande Pierre. Cinq signes, un seul mot :\n\nGOLEM"
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Le trident, c'est G.\nLes deux flèches qui se fuient, c'est O.\nLe sablier, c'est L.\nLe losange cassé, c'est E.\nLa spirale, c'est M."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Pour le reste, compare. Les mots courts d'abord : ROC, NOM, DORS.\n\nUn Graveur apprenait les vingt-six signes en un hiver. Un Cognegrès n'en connaît qu'un : le sien."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les Cognegrès étaient nos ouvriers. Quand l'un de nous mourait au travail, on donnait son nom au bloc qu'il n'avait pas fini.\n\nLe bloc finissait le travail tout seul."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

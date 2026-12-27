@@ -1,0 +1,15 @@
+# Cognegrès, animation « slam », pose 4
+scoreboard players set @s moteur.pose 64
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os1] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-0.84636f,-0.2192f],left_rotation:[-0.057f,0f,0f,0.9984f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0f,-0.59056f,0.0941f],left_rotation:[-0.082f,0f,0f,0.9966f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0f,-0.52876f,0.1778f],left_rotation:[-0.1205f,0f,0f,0.9927f],scale:[1.1533f,1.1533f,1.1533f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-0.8335f,-0.79916f,-0.0427f],left_rotation:[-0.9119f,-0.0977f,0.0456f,0.3961f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.0034f,0.19374f,0.977f],left_rotation:[-0.9914f,-0.1075f,0.0119f,0.0735f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:2,transformation:{translation:[-1.0901f,-0.72406f,0.7368f],left_rotation:[-0.9223f,-0.1158f,0.0381f,0.3667f],scale:[1.13f,1.13f,1.13f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.8335f,-0.79916f,-0.0427f],left_rotation:[-0.9119f,0.0977f,-0.0456f,0.3961f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[1.0034f,0.19374f,0.977f],left_rotation:[-0.9914f,0.1075f,-0.0119f,0.0735f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:2,transformation:{translation:[1.0901f,-0.72406f,0.7368f],left_rotation:[-0.9223f,0.1158f,-0.0381f,0.3667f],scale:[1.13f,1.13f,1.13f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0.0028f,-0.90366f,-0.8022f],left_rotation:[-0.0377f,-0.0084f,-0.0428f,0.9983f],scale:[1.1533f,1.1533f,1.1533f],right_rotation:[0f,0f,0f,1f]}}
+execute on vehicle at @s run function moteur:deplacement/viser
+execute on vehicle at @s rotated ~ 0 run function golems:monstres/cognegres/coup/slam_6

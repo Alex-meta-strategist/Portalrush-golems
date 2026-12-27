@@ -1,0 +1,9 @@
+# Gravéternel, animation « walk », pose 11
+scoreboard players set @s moteur.pose 168
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[-1.4285f,-2.96861f,0.7073f],left_rotation:[-0.364f,0.0299f,-0.0602f,0.929f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.4922f,-3.36421f,1.6175f],left_rotation:[-0.109f,0.002f,-0.0684f,0.9917f],scale:[1.0879f,1.0879f,1.0879f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[1.3911f,-3.07701f,0.5902f],left_rotation:[-0.2101f,-0.0496f,0.0773f,0.9734f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os21] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[0.4772f,-3.39561f,0.1677f],left_rotation:[-0.2885f,-0.0049f,0.0426f,0.9565f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os22] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.5074f,-3.78971f,-0.0962f],left_rotation:[0.7015f,0.04f,0.0156f,0.7114f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os23] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[0.4993f,-3.86221f,-0.2995f],left_rotation:[0.116f,0.0002f,-0.0006f,0.9932f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

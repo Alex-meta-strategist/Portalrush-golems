@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Souviens-toi"
+                },
+                "author": "Oriel",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "À la fin, il restait à chacun une seule chose : son propre nom.\n\nIls l'ont tous gravé le même soir sur la Grande Pierre. Puis ils se sont assis dans l'herbe, très calmes."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Des centaines de noms dans une seule pierre. Elle s'est levée.\n\nC'est le Gravéternel. Il ne protège pas un trésor. Il protège tout le monde."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Tu n'as pas de nom gravé ici. Pour lui, tu es quelqu'un qui vient effacer.\n\nEt s'il tombe, les noms s'envolent. Est-ce que c'est mal ? Je ne sais plus."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Sur la pierre, en tournant autour, il est écrit deux mots. Lis-les pour nous.\n\nOriel.\nOriel.\nOriel."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Cognegrès, animation « walk », pose 4
+scoreboard players set @s moteur.pose 98
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[-0.842f,-1.04721f,0.1738f],left_rotation:[0.2008f,-0.0306f,-0.0808f,0.9758f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[-1.1558f,-1.72461f,0.0611f],left_rotation:[-0.0637f,-0.0012f,-0.0839f,0.9944f],scale:[0.9994f,0.9994f,0.9994f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.8217f,-1.05241f,0.3519f],left_rotation:[-0.0472f,-0.074f,0.0982f,0.9913f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:8,transformation:{translation:[1.1449f,-1.71091f,0.5314f],left_rotation:[-0.2638f,-0.0866f,0.0797f,0.9574f],scale:[0.9529f,0.9529f,0.9529f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os13] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.258f,-2.04431f,0.1544f],left_rotation:[-0.5213f,0.034f,-0.0173f,0.8525f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os17] run data merge entity @s {start_interpolation:0,interpolation_duration:9,transformation:{translation:[0.286f,-2.44721f,-0.0778f],left_rotation:[0.3894f,0.0241f,-0.0148f,0.9207f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}

@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Un nom"
+                },
+                "author": "Oriel",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Toi qui arrives,\n\nje m'appelle Oriel. Je l'écris tout de suite, parce que demain je ne serai plus sûre.\n\nJe suis la dernière Graveuse de la vallée."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Nous avions une seule peur : oublier.\n\nLes autres craignent le loup ou l'hiver. Nous, c'était de chercher un mot et de ne pas le trouver."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Alors nous avons gravé. Vingt-six signes, un par son.\n\nD'abord les noms des morts. Puis ceux des vivants. Puis la recette de la soupe."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ne ris pas. Elle était très bonne, cette soupe.\n\nEnfin, c'est ce que dit la pierre."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

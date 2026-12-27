@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "La chienne de pierre"
+                },
+                "author": "Oriel",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Une enfant avait perdu sa chienne. Elle a gravé son nom sur un gros caillou, et elle l'a lu à voix haute, tous les soirs."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Le septième matin, le caillou était assis devant la porte.\n\nIl remuait ce qui lui servait de queue."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Voilà les Crocailles. Elles ne sont pas méchantes. Elles gardent.\n\nMais personne ne leur a jamais dit que la maison était vide."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Si l'une d'elles te saute dessus, essaie de l'appeler par son nom.\n\nJe te le donnerais bien. Je ne l'ai plus."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

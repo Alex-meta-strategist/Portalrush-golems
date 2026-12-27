@@ -1,0 +1,58 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:item_model": "golems:armes/lame_gravee",
+              "minecraft:item_name": {
+                "text": "Lame Gravée",
+                "color": "gold"
+              },
+              "minecraft:lore": [
+                {
+                  "text": "Un coup sur quatre, la rune explose",
+                  "color": "gray",
+                  "italic": false
+                }
+              ],
+              "minecraft:custom_data": {
+                "arme": "golems:lame_gravee"
+              },
+              "minecraft:rarity": "epic",
+              "minecraft:max_stack_size": 1,
+              "minecraft:enchantment_glint_override": false,
+              "minecraft:attribute_modifiers": [
+                {
+                  "type": "minecraft:attack_damage",
+                  "amount": 10,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_damage",
+                  "slot": "mainhand"
+                },
+                {
+                  "type": "minecraft:attack_speed",
+                  "amount": -2.4,
+                  "operation": "add_value",
+                  "id": "minecraft:base_attack_speed",
+                  "slot": "mainhand"
+                }
+              ],
+              "minecraft:max_damage": 2300,
+              "minecraft:enchantments": {
+                "minecraft:sharpness": 3,
+                "minecraft:unbreaking": 3
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

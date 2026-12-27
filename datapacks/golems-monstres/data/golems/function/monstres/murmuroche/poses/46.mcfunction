@@ -1,0 +1,10 @@
+# Murmuroche, animation « idle », pose 7
+scoreboard players set @s moteur.pose 47
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{translation:[0.0134f,-0.23103f,0.2861f],left_rotation:[0.01f,0.0394f,0.0111f,0.9991f],scale:[1.0489f,1.0489f,1.0489f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{translation:[0.0105f,-1.06063f,0.1983f],left_rotation:[0.008f,0.0001f,0.0109f,0.9999f],scale:[0.977f,0.977f,0.977f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{translation:[0.0106f,-1.06743f,-0.1846f],left_rotation:[0.008f,0.0001f,0.0109f,0.9999f],scale:[0.9559f,0.9559f,0.9559f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{translation:[-0.0003f,-0.56293f,0.015f],left_rotation:[0.008f,0.0001f,0.0109f,0.9999f],scale:[1.005f,1.005f,1.005f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os15] run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{translation:[0.0188f,-2.38033f,-0.0361f],left_rotation:[0.0323f,0.0006f,-0.0131f,0.9994f],scale:[0.9689f,0.9689f,0.9689f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os16] run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{translation:[0.0267f,-2.03113f,-0.0147f],left_rotation:[0.0167f,0.0002f,0.0041f,0.9999f],scale:[0.9572f,0.9572f,0.9572f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os17] run data merge entity @s {start_interpolation:0,interpolation_duration:20,transformation:{translation:[0.0229f,-1.63133f,-0.002f],left_rotation:[0.008f,0.0001f,0.0109f,0.9999f],scale:[1.019f,1.019f,1.019f],right_rotation:[0f,0f,0f,1f]}}

@@ -1,0 +1,11 @@
+# Gravéternel, animation « seisme », pose 8
+scoreboard players set @s moteur.pose 117
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.4646f,0.28738f,-0.1401f],left_rotation:[-0.9864f,-0.085f,0.0037f,-0.1403f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.5717f,0.76908f,-1.1548f],left_rotation:[-0.99f,-0.0846f,0.0059f,-0.1125f],scale:[1.0879f,1.0879f,1.0879f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-2.0178f,0.49448f,-2.2154f],left_rotation:[-0.99f,-0.0846f,0.0059f,-0.1125f],scale:[1.1543f,1.1543f,1.1543f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os9] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.1178f,0.65158f,-2.2454f],left_rotation:[-0.99f,-0.0846f,0.0059f,-0.1125f],scale:[1.1543f,1.1543f,1.1543f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os10] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[-1.8156f,-0.00232f,-0.0703f],left_rotation:[-0.9864f,-0.085f,0.0037f,-0.1403f],scale:[1.1543f,1.1543f,1.1543f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os12] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[1.6272f,0.24948f,-0.1346f],left_rotation:[-0.9808f,0.1359f,-0.0058f,-0.1395f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os13] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[1.9464f,-0.07482f,-0.058f],left_rotation:[-0.9808f,0.1359f,-0.0058f,-0.1395f],scale:[1.1543f,1.1543f,1.1543f],right_rotation:[0f,0f,0f,1f]}}
+execute on vehicle at @s run function moteur:deplacement/viser

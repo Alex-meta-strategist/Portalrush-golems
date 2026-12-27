@@ -1,0 +1,74 @@
+{
+  "griffe_crocaille": {
+    "nom": "Griffe de Crocaille",
+    "couleur": "gray",
+    "description": "Chaque coup projette des éclats sur les voisins",
+    "objet": "iron_sword",
+    "degats": 8,
+    "coups_par_seconde": 1.8,
+    "usure": 560,
+    "pouvoir": true
+  },
+  "pique_menhir": {
+    "nom": "Pique-Menhir",
+    "couleur": "gray",
+    "description": "Frappe de très loin",
+    "objet": "iron_spear",
+    "degats": 9,
+    "coups_par_seconde": 1.2,
+    "allonge": 2,
+    "usure": 560
+  },
+  "poing_cognegres": {
+    "nom": "Poing de Cognegrès",
+    "couleur": "yellow",
+    "description": "Envoie valser la cible et la sonne",
+    "objet": "iron_axe",
+    "degats": 13,
+    "coups_par_seconde": 0.95,
+    "usure": 750,
+    "enchantements": {
+      "knockback": 2
+    },
+    "pouvoir": true
+  },
+  "baton_murmurant": {
+    "nom": "Bâton Murmurant",
+    "couleur": "light_purple",
+    "description": "Clic droit : lance un éclat gravé",
+    "objet": "carrot_on_a_stick",
+    "degats": 5,
+    "coups_par_seconde": 1.6
+  },
+  "lame_gravee": {
+    "nom": "Lame Gravée",
+    "couleur": "gold",
+    "description": "Un coup sur quatre, la rune explose",
+    "objet": "netherite_sword",
+    "degats": 11,
+    "coups_par_seconde": 1.6,
+    "usure": 2300,
+    "rarete": "epic",
+    "enchantements": {
+      "sharpness": 3,
+      "unbreaking": 3
+    },
+    "pouvoir": true
+  },
+  "marteau_graveternel": {
+    "nom": "Marteau du Gravéternel",
+    "couleur": "gold",
+    "description": "Toutes les 5 s, une onde de choc frappe et ralentit tout autour",
+    "objet": "mace",
+    "degats": 18,
+    "coups_par_seconde": 0.85,
+    "usure": 2300,
+    "rarete": "epic",
+    "enchantements": {
+      "density": 3,
+      "unbreaking": 3,
+      "mending": 1
+    },
+    "pouvoir": true
+  }
+}
