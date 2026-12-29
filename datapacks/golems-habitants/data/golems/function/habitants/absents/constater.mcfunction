@@ -1,5 +1,5 @@
 # ... sauf si son habitant répond présent. Au 4e soupçon, il est déclaré vaincu.
-execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=golems.habitant,tag=!golems.v2,scores={moteur.mort=0}] at @s run function gardes:quitter
+execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=golems.habitant,tag=!golems.v3,scores={moteur.mort=0}] at @s run function gardes:quitter
 execute as @e[type=minecraft:item_display,tag=moteur.racine,tag=golems.habitant] run function golems:habitants/absents/present
 execute if score #p0 golems.absent matches 4.. if score #p0 golems.etat matches 1 run scoreboard players set #p0 golems.etat 2
 execute if score #p1 golems.absent matches 4.. if score #p1 golems.etat matches 1 run scoreboard players set #p1 golems.etat 2

@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Chaque coup projette des éclats sur les voisins",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Peu commun, niveau 1",
+        "color": "#f2e35c",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +4 End",
+          "color": "#c58bff",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "golems:griffe_crocaille",
+      "affinites": {
+        "end": 4
+      }
+    },
+    "minecraft:rarity": "uncommon"
+  }
+}
