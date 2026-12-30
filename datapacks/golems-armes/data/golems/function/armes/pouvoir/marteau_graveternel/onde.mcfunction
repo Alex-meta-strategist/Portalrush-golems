@@ -1,7 +1,7 @@
 # Exécutée à la position de la cible frappée.
-execute as @e[type=#golems:armes/ennemis,tag=!golems.armes.source,distance=..5] run damage @s 9 minecraft:mob_attack by @p[tag=golems.armes.porteur]
+execute as @e[type=#golems:armes/ennemis,tag=!golems.armes.source,distance=..5] run damage @s 4 minecraft:mob_attack by @p[tag=golems.armes.porteur]
 # la cible vient d'encaisser le coup : le jeu ne compte que ce qui dépasse, d'où ce chiffre plus grand
-execute as @n[tag=golems.armes.source,distance=..3] run damage @s 27 minecraft:mob_attack by @p[tag=golems.armes.porteur]
+execute as @n[tag=golems.armes.source,distance=..3] run damage @s 13 minecraft:mob_attack by @p[tag=golems.armes.porteur]
 effect give @e[type=#golems:armes/ennemis,distance=..5] minecraft:slowness 3 2 true
 particle minecraft:explosion ~ ~.6 ~ .4 .1 .4 0 3 normal @a[distance=..64]
 playsound minecraft:entity.generic.explode player @a[distance=..48] ~ ~ ~ 1.2 0.6

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "golems:armures/graveurs_tete",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "golems:armures/graveurs_torse",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "golems:armures/graveurs_jambieres",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "golems:armures/graveurs_pieds",
+          "weight": 4
+        }
+      ]
+    }
+  ]
+}

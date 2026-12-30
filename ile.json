@@ -2,6 +2,7 @@
   "id": "golems",
   "nom": "Vallée des Golems",
   "devise": "Les pierres gravées se souviennent",
+  "niveau": 1,
   "depart": {
     "x": -4,
     "y": 117,

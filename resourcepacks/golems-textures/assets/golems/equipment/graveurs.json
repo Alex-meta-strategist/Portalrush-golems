@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "golems:graveurs"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "golems:graveurs"
+      }
+    ]
+  }
+}
